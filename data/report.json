@@ -1,0 +1,83 @@
+{
+ "generated_at": "2026-12-13 12:25 WIB",
+ "total_sec": 9,
+ "pass": false,
+ "sources": {
+  "XXI": {
+   "source": "XXI",
+   "index": {
+    "status": 403,
+    "ms": 142,
+    "bytes": 5395
+   },
+   "ok": false,
+   "error": "index HTTP 403",
+   "snippet": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
+   "hint": "kemungkinan halaman blokir/captcha",
+   "rows": 0,
+   "sec": 0
+  },
+  "CGV": {
+   "source": "CGV",
+   "coverage": "default halaman (Jakarta, hari ini)",
+   "index": {
+    "status": 200,
+    "ms": 2568,
+    "bytes": 112158
+   },
+   "movies_listed": 0,
+   "ok": false,
+   "error": "tidak ada /en/movies/info/<id> di halaman daftar",
+   "snippet": "<!DOCTYPE html><html class=\"overflow-x-hidden roboto_790d7814-module__udjtGG__variable\" lang=\"en\" data-scroll-behavior=\"smooth\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover\"/><link rel=\"styleshe",
+   "rows": 0,
+   "sec": 3
+  },
+  "Cinepolis": {
+   "source": "Cinepolis",
+   "date": "13/12/2026",
+   "index": {
+    "status": 403,
+    "ms": 246,
+    "bytes": 4910
+   },
+   "ok": false,
+   "error": "index HTTP 403",
+   "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![e",
+   "hint": "kemungkinan halaman blokir/captcha",
+   "rows": 0,
+   "sec": 0
+  },
+  "IMDb": {
+   "suggestion": {
+    "status_hist": {},
+    "matched": 0,
+    "of": 0
+   },
+   "datasets": {
+    "ratings": {
+     "status": 200,
+     "rows": 1742443,
+     "ms": 808
+    },
+    "crew": {
+     "status": 200,
+     "rows": 13065616,
+     "ms": 5223
+    }
+   },
+   "with_id": 0,
+   "with_rating": 0,
+   "with_director": 0,
+   "ok": true,
+   "sec": 6
+  },
+  "YouTube": {
+   "ok": false,
+   "films_with_trailer_id": 0,
+   "views_found": 0,
+   "status_hist": {},
+   "sec": 0
+  }
+ },
+ "films_total": 0
+}
