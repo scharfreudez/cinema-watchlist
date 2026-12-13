@@ -1,14 +1,18 @@
 {
- "generated_at": "2026-12-13 12:25 WIB",
- "total_sec": 9,
+ "generated_at": "2026-12-13 12:26 WIB",
+ "total_sec": 8,
  "pass": false,
  "sources": {
   "XXI": {
    "source": "XXI",
    "index": {
     "status": 403,
-    "ms": 142,
-    "bytes": 5395
+    "ms": 117,
+    "bytes": 5406,
+    "server": "cloudflare",
+    "cf_ray": "a6928e4c1e19826f-IAD",
+    "cf_mitigated": "challenge",
+    "title": "Just a moment..."
    },
    "ok": false,
    "error": "index HTTP 403",
@@ -22,23 +26,102 @@
    "coverage": "default halaman (Jakarta, hari ini)",
    "index": {
     "status": 200,
-    "ms": 2568,
-    "bytes": 112158
+    "ms": 2374,
+    "bytes": 112158,
+    "server": "CW",
+    "cf_ray": null,
+    "cf_mitigated": null,
+    "title": "Jadwal Tayang Film | CGV Cinemas"
    },
    "movies_listed": 0,
+   "debug": {
+    "hrefs_movie": [
+     "/movies"
+    ],
+    "rsc_len": 70762,
+    "ctx": [
+     "\"CGV\"/><meta name=\"keywords\" content=\"bioskop,cinema,bioskop terdekat,cgv,cgv indonesia,cultureplex,blitz,blitzmegaplex,movie,bioskop,cinema,ticket,film,premiere,velvet,4dx,gold class,spherex,screenx,sweetbox,3d\"/><meta name=\"robots\" content=\"index, follow\"/><meta property=\"og:ti",
+     "6-10-08\\\",\\\"auditoriums\\\":[]},{\\\"id\\\":\\\"26083600\\\",\\\"name\\\":\\\"JOSEPHINE\\\",\\\"image_url\\\":\\\"https://cdn.cgv.id/uploads_v2/movie/compressed/26083600.jpg?version=1\\\",\\\"type\\\":1,\\\"genre\\\":\\\"CRIME\\\",\\\"duration\\\":121,\\\"censor_rating\\\":\\\"17+\\\",\\\"opening_date\\\":\\\"2026-12-09\\\",\\\"hide_openi",
+     "7.js\",\"/_next/static/chunks/0itsfxwz01b2t.js\",\"/_next/static/chunks/0mx2hwih.p0r-.js\"],\"default\"] 2f:[\"$\",\"$L34\",null,{\"moviePlayings\":[{\"id\":\"26077100\",\"name\":\"3726 MDPL\",\"image_url\":\"https://cdn.cgv.id/uploads_v2/movie/compressed/26077100.jpg?version=2\",\"type\":1,\"genre\":\"ROMANC",
+     "ums\":[]},{\"id\":\"26084900\",\"name\":\"ONE PIECE HEROINES & ONE PIECE FAN LETTER\",\"image_url\":\"https://cdn.cgv.id/uploads_v2/movie/compressed/26084900.jpg?version=2\",\"type\":3,\"genre\":\"ANIMATION\",\"duration\":47,\"censor_rating\":\"13+\",\"opening_date\":\"2026-12-25\",\"hide_opening_date\":false,"
+    ],
+    "api_hosts": [
+     "https://cdn.cgv.id/uploads_v2/cinemas/002_mobile.jpg",
+     "https://www.cgv.id/movies",
+     "https://cdn.cgv.id/assets/images/cgv-og-image-banner.jpg",
+     "https://cdn.cgv.id/assets/images/favicon.ico",
+     "https://cdn.cgv.id/assets/images/apple-touch-icon.png",
+     "https://cdn.cgv.id/assets/mobile/web/images/logo-cgv-white.png",
+     "https://cdn.cgv.id/assets/kiosk/loading/loadingRed.gif",
+     "https://cdn.cgv.id/uploads_v2/movie/compressed/26077100.jpg?version=2",
+     "https://cdn.cgv.id/uploads/auditorium-types/background-main/oxCeu-2022110105461",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-white/WbZxz-20221114032826.",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-color/6KRJF-20221114032826.",
+     "https://cdn.cgv.id/uploads/auditorium-types/background-main/nX6wJ-2022110105505",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-white/YiQyG-20221124095336.",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-color/G1i1O-20221124095336.",
+     "https://cdn.cgv.id/uploads/auditorium-types/background-main/Ng0wG-2022110105501",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-white/vlxTc-20221124094830.",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-color/Y41dG-20221124094830.",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/background-main/MQ3Bp-2025090306",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-white/ZYeVb-20250903063712.",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-color/q07Sq-20250903063712.",
+     "https://cdn.cgv.id/uploads_v2/movie/compressed/26083400.jpg?version=1",
+     "https://cdn.cgv.id/uploads_v2/movie/compressed/26084100.jpg?version=2",
+     "https://cdn.cgv.id/uploads_v2/movie/compressed/26074700.jpg?version=1",
+     "https://cdn.cgv.id/uploads_v2/movie/compressed/26074900.jpg?version=1",
+     "https://cdn.cgv.id/uploads/auditorium-types/background-main/Kt9FW-2022110105471",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-white/6QvdQ-20241230104045.",
+     "https://cdn.cgv.id/uploads_v2/auditorium-types/logo-color/44gdp-20241230104045.",
+     "https://cdn.cgv.id/uploads_v2/movie/compressed/26076300.jpg?version=1",
+     "https://cdn.cgv.id/uploads_v2/movie/compressed/26075800.jpg?version=1",
+     "https://cdn.cgv.id/uploads/auditorium-types/background-main/xqq3O-2022110105452"
+    ],
+    "scripts": [
+     "/_next/static/chunks/0yytip0.~m7o6.js",
+     "/_next/static/chunks/068wl2xvz~f_p.js",
+     "/_next/static/chunks/0wd.m~e8e5x2z.js",
+     "/_next/static/chunks/0a4obwdu-6drk.js",
+     "/_next/static/chunks/turbopack-03clu6y_l1y8i.js",
+     "/_next/static/chunks/0ujjy6lt1as~0.js",
+     "/_next/static/chunks/0vvntk7gt1e_p.js",
+     "/_next/static/chunks/09l9clv5f5wqz.js",
+     "/_next/static/chunks/07i~dowh7sweu.js",
+     "/_next/static/chunks/0bt4xb6k2zku4.js",
+     "/_next/static/chunks/0oeox_t.pl_jg.js",
+     "/_next/static/chunks/0owvbze495hes.js",
+     "/_next/static/chunks/0g_713.zti-hu.js",
+     "/_next/static/chunks/0xvbj950mlq1p.js",
+     "/_next/static/chunks/0fphoa2flduoc.js",
+     "/_next/static/chunks/0.we2buuleo-7.js",
+     "/_next/static/chunks/0itsfxwz01b2t.js",
+     "/_next/static/chunks/0jolzd-5f6_zi.js",
+     "/_next/static/chunks/0a9p5z~rjdhc5.js",
+     "/_next/static/chunks/0pvzuxc19n-uu.js",
+     "/_next/static/chunks/0goej8f5zt8d..js",
+     "/_next/static/chunks/0s39~qvpv~6we.js",
+     "/_next/static/chunks/0mx2hwih.p0r-.js",
+     "/_next/static/chunks/03~yq9q893hmn.js",
+     "/_next/static/chunks/0pm.eqwgca0s3.js"
+    ]
+   },
    "ok": false,
    "error": "tidak ada /en/movies/info/<id> di halaman daftar",
    "snippet": "<!DOCTYPE html><html class=\"overflow-x-hidden roboto_790d7814-module__udjtGG__variable\" lang=\"en\" data-scroll-behavior=\"smooth\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover\"/><link rel=\"styleshe",
    "rows": 0,
-   "sec": 3
+   "sec": 2
   },
   "Cinepolis": {
    "source": "Cinepolis",
    "date": "13/12/2026",
    "index": {
     "status": 403,
-    "ms": 246,
-    "bytes": 4910
+    "ms": 185,
+    "bytes": 4912,
+    "server": "cloudflare",
+    "cf_ray": "a6928e4cace2aa3a-IAD",
+    "cf_mitigated": null,
+    "title": "Attention Required! | Cloudflare"
    },
    "ok": false,
    "error": "index HTTP 403",
@@ -57,19 +140,19 @@
     "ratings": {
      "status": 200,
      "rows": 1742443,
-     "ms": 808
+     "ms": 640
     },
     "crew": {
      "status": 200,
-     "rows": 13065616,
-     "ms": 5223
+     "rows": 13064212,
+     "ms": 4469
     }
    },
    "with_id": 0,
    "with_rating": 0,
    "with_director": 0,
    "ok": true,
-   "sec": 6
+   "sec": 5
   },
   "YouTube": {
    "ok": false,
