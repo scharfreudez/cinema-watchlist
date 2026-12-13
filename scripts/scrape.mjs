@@ -63,7 +63,7 @@ async function http(url, { method = 'GET', headers = {}, body, jar, timeout = 30
       }
       const text = await res.text();
       clearTimeout(timer);
-      last = { ok: res.ok, status: res.status, text, url: u, ms: Date.now() - t1 };
+      last = { ok: res.ok, status: res.status, text, url: u, ms: Date.now() - t1, server: res.headers.get('server'), cfray: res.headers.get('cf-ray'), mitigated: res.headers.get('cf-mitigated') };
       if ((res.status >= 500 || res.status === 429) && a < retries) { await sleep(2500 * (a + 1)); continue; }
       return last;
     } catch (e) {
@@ -119,7 +119,7 @@ function addRow(chain, judul, bioskop, fmt, times, yt) {
 async function scrapeXXI() {
   const r = { source: 'XXI' };
   const idx = await http('https://21cineplex.com/theaters', { timeout: 60000, retries: 3 });
-  r.index = { status: idx.status, ms: idx.ms, bytes: idx.text.length };
+  r.index = { status: idx.status, ms: idx.ms, bytes: idx.text.length, server: idx.server, cf_ray: idx.cfray, cf_mitigated: idx.mitigated, title: clean((idx.text.match(/<title>([^<]*)/i) || [])[1]) };
   if (!idx.ok) return { ...r, ok: false, error: `index HTTP ${idx.status} ${idx.error || ''}`.trim(), snippet: snippet(idx.text), hint: blockHint(idx.text), rows: 0 };
 
   const $ = cheerio.load(idx.text);
@@ -215,11 +215,21 @@ function parseCinemas(html) {
 async function scrapeCGV() {
   const r = { source: 'CGV', coverage: 'default halaman (Jakarta, hari ini)' };
   const idx = await http('https://www.cgv.id/en/movies', { timeout: 45000, retries: 2 });
-  r.index = { status: idx.status, ms: idx.ms, bytes: idx.text.length };
+  r.index = { status: idx.status, ms: idx.ms, bytes: idx.text.length, server: idx.server, cf_ray: idx.cfray, cf_mitigated: idx.mitigated, title: clean((idx.text.match(/<title>([^<]*)/i) || [])[1]) };
   if (!idx.ok) return { ...r, ok: false, error: `index HTTP ${idx.status} ${idx.error || ''}`.trim(), snippet: snippet(idx.text), hint: blockHint(idx.text), rows: 0 };
   const hay = idx.text + rscText(idx.text);
   const ids = [...new Set([...hay.matchAll(/\/(?:en\/)?movies\/info\/([A-Za-z0-9_-]+)/g)].map((m) => m[1]))];
   r.movies_listed = ids.length;
+  if (!ids.length) {
+    const $i = cheerio.load(idx.text);
+    r.debug = {
+      hrefs_movie: [...new Set($i('a[href*="movie"]').map((_, a) => $i(a).attr('href')).get())].slice(0, 30),
+      rsc_len: rscText(idx.text).length,
+      ctx: [...hay.matchAll(/movie/gi)].slice(0, 400).filter((_, i) => i % 40 === 0).map((m) => hay.slice(Math.max(0, m.index - 120), m.index + 160).replace(/\s+/g, ' ')),
+      api_hosts: [...new Set([...hay.matchAll(/https?:\/\/[a-z0-9.-]*cgv[a-z0-9.-]*\/[^"'\s\\]{0,60}/gi)].map((m) => m[0]))].slice(0, 30),
+      scripts: $i('script[src]').map((_, x) => $i(x).attr('src')).get().slice(0, 30),
+    };
+  }
   if (!ids.length) return { ...r, ok: false, error: 'tidak ada /en/movies/info/<id> di halaman daftar', snippet: snippet(idx.text), hint: blockHint(idx.text), rows: 0 };
 
   const statuses = []; const noJson = []; let rows = 0; const titles = new Set(); const cinemas = new Set();
@@ -255,7 +265,7 @@ async function scrapeCinepolis() {
   const r = { source: 'Cinepolis', date: TODAY_DMY };
   const BASE = 'https://www.cinepolis.co.id';
   const idx = await http(`${BASE}/`, { jar: new Jar(), timeout: 45000, retries: 2 });
-  r.index = { status: idx.status, ms: idx.ms, bytes: idx.text.length };
+  r.index = { status: idx.status, ms: idx.ms, bytes: idx.text.length, server: idx.server, cf_ray: idx.cfray, cf_mitigated: idx.mitigated, title: clean((idx.text.match(/<title>([^<]*)/i) || [])[1]) };
   if (!idx.ok) return { ...r, ok: false, error: `index HTTP ${idx.status} ${idx.error || ''}`.trim(), snippet: snippet(idx.text), hint: blockHint(idx.text), rows: 0 };
   const movies = new Map();
   for (const m of idx.text.matchAll(/\/movies\/([^\/"'?#\s]+)\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/gi)) {
