@@ -218,7 +218,12 @@ async function scrapeCGV() {
   r.index = { status: idx.status, ms: idx.ms, bytes: idx.text.length, server: idx.server, cf_ray: idx.cfray, cf_mitigated: idx.mitigated, title: clean((idx.text.match(/<title>([^<]*)/i) || [])[1]) };
   if (!idx.ok) return { ...r, ok: false, error: `index HTTP ${idx.status} ${idx.error || ''}`.trim(), snippet: snippet(idx.text), hint: blockHint(idx.text), rows: 0 };
   const hay = idx.text + rscText(idx.text);
-  const ids = [...new Set([...hay.matchAll(/\/(?:en\/)?movies\/info\/([A-Za-z0-9_-]+)/g)].map((m) => m[1]))];
+  const names = new Map();
+  for (const raw of extractArrays(rscText(idx.text), '"moviePlayings":[')) {
+    try { for (const m of JSON.parse(raw)) if (m?.id) names.set(String(m.id), clean(m.name)); } catch {}
+  }
+  for (const m of hay.matchAll(/\/(?:en\/)?movies\/info\/([A-Za-z0-9_-]+)/g)) if (!names.has(m[1])) names.set(m[1], '');
+  const ids = [...names.keys()];
   r.movies_listed = ids.length;
   if (!ids.length) {
     const $i = cheerio.load(idx.text);
@@ -232,7 +237,7 @@ async function scrapeCGV() {
   }
   if (!ids.length) return { ...r, ok: false, error: 'tidak ada /en/movies/info/<id> di halaman daftar', snippet: snippet(idx.text), hint: blockHint(idx.text), rows: 0 };
 
-  const statuses = []; const noJson = []; let rows = 0; const titles = new Set(); const cinemas = new Set();
+  const statuses = []; const noJson = []; const pageSample = []; let rows = 0; const titles = new Set(); const cinemas = new Set();
   await pool(ids, 4, async (id) => {
     const url = `https://www.cgv.id/en/movies/info/${id}`;
     const p = await http(url, { timeout: 45000, retries: 2 });
@@ -240,10 +245,10 @@ async function scrapeCGV() {
     if (!p.ok) return;
     const $p = cheerio.load(p.text);
     let judul = clean($p('meta[property="og:title"]').attr('content') || $p('h1').first().text() || $p('title').text());
-    judul = judul.split(/\s[|\-–]\s/)[0].trim();
+    judul = names.get(id) || judul.split(/\s[|\-–]\s/)[0].trim();
     const ytm = (p.text + rscText(p.text)).match(YT_RE);
     const arr = parseCinemas(p.text);
-    if (!arr) { noJson.push(id); return; }
+    if (!arr) { noJson.push(id); if (pageSample.length < 2) pageSample.push({ id, status: p.status, bytes: p.text.length, has_cinemas_key: (p.text + rscText(p.text)).includes('cinemas') }); return; }
     for (const c of arr) {
       const name = clean(c.name);
       for (const st of c.schedule_types || []) {
@@ -254,7 +259,7 @@ async function scrapeCGV() {
       }
     }
   });
-  return { ...r, ok: rows > 0, pages_ok: statuses.filter((s) => s === 200).length, status_hist: hist(statuses), pages_without_cinemas_json: noJson.length, rows, films: titles.size, cinemas: cinemas.size, cinema_names: [...cinemas].slice(0, 40) };
+  return { ...r, ok: rows > 0, pages_ok: statuses.filter((s) => s === 200).length, status_hist: hist(statuses), pages_without_cinemas_json: noJson.length, no_json_sample: pageSample, rows, films: titles.size, cinemas: cinemas.size, cinema_names: [...cinemas].slice(0, 40) };
 }
 
 // ---------- 3. Cinépolis ----------
