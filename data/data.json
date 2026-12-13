@@ -1,4 +1,1203 @@
 {
- "generated_at": "2026-12-13 12:26 WIB",
- "films": []
+ "generated_at": "2026-12-13 12:27 WIB",
+ "films": [
+  {
+   "judul": "3726 MDPL",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "14:55"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "12:45 14:45 16:45 18:45 20:45"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "13:45 15:45 17:45 19:45 21:45"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SATIN",
+      "15:15 17:15 19:15"
+     ],
+     [
+      "Aeon Mall JGC",
+      "VELVET",
+      "18:30"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "12:55 15:05 17:15 19:25 21:30"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "13:55 16:05 18:15 20:25"
+     ],
+     [
+      "Central Park",
+      "VELVET",
+      "16:35 18:45"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "13:00 15:00 17:00 19:00 21:00"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "14:00 16:00 18:00 20:00"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "18:30 20:30"
+     ],
+     [
+      "Green Pramuka Mall",
+      "REGULAR",
+      "13:15 15:15 17:15 19:15 21:15"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "14:30 16:30 18:30"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "13:15 15:15 17:15 19:15 21:15"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "13:40 18:35 20:35"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "16:10 18:15"
+     ],
+     [
+      "Slipi Jaya",
+      "REGULAR",
+      "13:00 15:00 17:00 19:00 21:00"
+     ],
+     [
+      "Slipi Jaya",
+      "REGULAR",
+      "14:00 16:00 18:00 20:00"
+     ],
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "13:35 15:40 17:45 19:45"
+     ],
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "14:25 16:30 21:00"
+     ],
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "18:15"
+     ],
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "19:00"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "12:40 14:50 16:55 19:00 21:10"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "12:45 14:50 16:55"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "15:50 18:05"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt43678558",
+    "rating": 6.5,
+    "votes": 122,
+    "rank": 5274,
+    "cast": "Abun Sungkar, Callista Arum",
+    "director": "Fajar Bustomi",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "ot3wNPKVPFk"
+  },
+  {
+   "judul": "ARTHOUSE: ALL OF A SUDDEN",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "20:15"
+     ]
+    ]
+   },
+   "imdb": null,
+   "yt_views": null,
+   "yt_id": "2AxtdPvDojA"
+  },
+  {
+   "judul": "ARTHOUSE: LA GRADIVA",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "17:20"
+     ]
+    ]
+   },
+   "imdb": null,
+   "yt_views": null,
+   "yt_id": "5yY6V9MbEoE"
+  },
+  {
+   "judul": "BABY SHARK CHRISTMAS SPECIAL: THE SANTA CONTEST",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Central Park",
+      "REGULAR",
+      "14:15 17:30"
+     ],
+     [
+      "Grand Indonesia",
+      "(MINI) SCREENX",
+      "13:20 17:30"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt50107544",
+    "rating": null,
+    "votes": null,
+    "rank": 37691,
+    "cast": "Bommie Han, Michael David Yantzi",
+    "director": "Byeon Hee-sun",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "7ng70rlHMPg"
+  },
+  {
+   "judul": "DESEMBER JANI",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "21:15"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "16:50"
+     ],
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "17:00"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt39673642",
+    "rating": 7.7,
+    "votes": 14,
+    "rank": null,
+    "cast": null,
+    "director": "Ariani Darmawan",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "qYnAusMGv4o"
+  },
+  {
+   "judul": "DUNE: PART TWO (REISSUE)",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Grand Indonesia",
+      "STARIUM",
+      "14:40"
+     ],
+     [
+      "Grand Indonesia",
+      "4DX",
+      "20:25"
+     ],
+     [
+      "Central Park",
+      "SCREENX",
+      "13:40 20:15"
+     ],
+     [
+      "Central Park",
+      "4DX",
+      "21:10"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SCREENX",
+      "13:00 16:20"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SCREENX",
+      "13:00 16:20"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt15239678",
+    "rating": 8.4,
+    "votes": 814516,
+    "rank": 85,
+    "cast": "Timothée Chalamet, Zendaya",
+    "director": "Denis Villeneuve",
+    "year": 2024
+   },
+   "yt_views": null,
+   "yt_id": "oA0mEsufJ58"
+  },
+  {
+   "judul": "GODZILLA MINUS ZERO",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Pacific Place",
+      "REGULAR",
+      "13:30"
+     ],
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "15:50"
+     ],
+     [
+      "Pacific Place",
+      "VELVET",
+      "17:35 20:25"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "13:15 16:00 18:45"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt34384661",
+    "rating": 7.8,
+    "votes": 36244,
+    "rank": 186,
+    "cast": "Minami Hamabe, Ryūnosuke Kamiki",
+    "director": "Takashi Yamazaki",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "pWJjYoqVSjQ"
+  },
+  {
+   "judul": "HAJATAN SETAN",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Slipi Jaya",
+      "REGULAR",
+      "17:35 19:45"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt50222699",
+    "rating": null,
+    "votes": null,
+    "rank": 34428,
+    "cast": "Ari Irham, Alika Jantinia",
+    "director": "Bambang Drias, Eko Kristianto",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "vqDR9gn7ntw"
+  },
+  {
+   "judul": "HAMKA: AWAL MULA (VOL 3)",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Slipi Jaya",
+      "REGULAR",
+      "12:40 15:10"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt27246088",
+    "rating": 7.8,
+    "votes": 21,
+    "rank": 16205,
+    "cast": "Vino G. Bastian, Laudya Cynthia Bella",
+    "director": "Fajar Bustomi",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "iHTRyacoIS4"
+  },
+  {
+   "judul": "HEXED",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "13:25"
+     ],
+     [
+      "Pacific Place",
+      "VELVET",
+      "15:15"
+     ],
+     [
+      "Grand Indonesia",
+      "VELVET",
+      "13:00"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt38077943",
+    "rating": 6.6,
+    "votes": 5509,
+    "rank": 61,
+    "cast": "Hailee Steinfeld, Rashida Jones",
+    "director": "Jason Hand, Fawn Veerasunthorn",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "X2ENXKQIr-A"
+  },
+  {
+   "judul": "HOME A LOAN",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Central Park",
+      "REGULAR",
+      "15:35"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "13:35 21:20"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "13:55"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "21:20"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "14:10 20:15"
+     ],
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "17:00"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "17:40 19:30 21:20"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "20:15"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt52212310",
+    "rating": null,
+    "votes": null,
+    "rank": 74894,
+    "cast": "Yoo Seon, Lee Jong-hyuk",
+    "director": "Tae-kyeong Kim",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "ESoQxE1lmsY"
+  },
+  {
+   "judul": "JOSEPHINE",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Central Park",
+      "REGULAR",
+      "12:30 17:40"
+     ],
+     [
+      "FX Sudirman",
+      "SATIN",
+      "14:00 19:00"
+     ],
+     [
+      "Poins Mall",
+      "SATIN",
+      "16:25"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "18:45"
+     ],
+     [
+      "Grand Indonesia",
+      "(MINI) SCREENX",
+      "18:55 21:25"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt32321285",
+    "rating": 8,
+    "votes": 2370,
+    "rank": 166,
+    "cast": "Mason Reeves, Channing Tatum",
+    "director": "Beth de Araújo",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "DChbFCKgszY"
+  },
+  {
+   "judul": "LAUT BERCERITA",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "17:50 20:35"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt39073337",
+    "rating": 7.4,
+    "votes": 256,
+    "rank": null,
+    "cast": null,
+    "director": "Yosep Anggi Noen",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "LTOhbkfsdU4"
+  },
+  {
+   "judul": "MAATRUBHUMI",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Bella Terra Lifestyle Center",
+      "GOLD CLASS",
+      "13:20"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "20:50"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt27610832",
+    "rating": 8.4,
+    "votes": 19631,
+    "rank": 153,
+    "cast": "Salman Khan, Chitrangda Singh",
+    "director": "Apoorva Lakhia",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "fA8-gXDoAk8"
+  },
+  {
+   "judul": "MENANG UNTUK KALAH",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "12:55 15:20"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt52317814",
+    "rating": null,
+    "votes": null,
+    "rank": 179348,
+    "cast": "Ajil Ditto, Tike Priatnakusumah",
+    "director": "Hasto Broto, Naviri SK",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "UInLRjvlJdE"
+  },
+  {
+   "judul": "ONCE UPON A TIME IN THE MIDDLE EAST",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Grand Indonesia",
+      "(MINI) SCREENX",
+      "14:40"
+     ],
+     [
+      "Grand Indonesia",
+      "GOLD CLASS",
+      "17:55"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "16:45 19:35"
+     ],
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "18:40"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "20:20"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt34386754",
+    "rating": 8.2,
+    "votes": 3145,
+    "rank": 2409,
+    "cast": "Teng Shen, Qiming Jiang",
+    "director": "Muye Wen",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "MzEHRmiZXV0"
+  },
+  {
+   "judul": "PULANG KAMPUNG",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "13:25 15:50 20:20"
+     ],
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "14:35 21:05"
+     ],
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "18:35"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "13:25 15:50 18:15 20:40"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SATIN",
+      "21:25"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "13:50 16:10"
+     ],
+     [
+      "Green Pramuka Mall",
+      "REGULAR",
+      "14:05 16:25 18:45 21:10"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "13:00 15:20 17:40 20:00"
+     ],
+     [
+      "Slipi Jaya",
+      "REGULAR",
+      "13:30 15:50 18:10 20:30"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "14:00"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "15:10"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "21:45"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt39073352",
+    "rating": 8.5,
+    "votes": 91,
+    "rank": null,
+    "cast": null,
+    "director": "Bene Dion Rajagukguk, Kristo Immanuel",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "OC0ZaaCzScc"
+  },
+  {
+   "judul": "RAMAYANA - DIRECTOR'S CUT",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Aeon Mall JGC",
+      "VELVET",
+      "14:30"
+     ],
+     [
+      "Aeon Mall JGC",
+      "GOLD CLASS",
+      "20:15"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "SATIN SUITE",
+      "15:30 19:30"
+     ],
+     [
+      "Pacific Place",
+      "VELVET",
+      "12:50 20:00"
+     ],
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "15:30"
+     ],
+     [
+      "Grand Indonesia",
+      "SATIN",
+      "13:45"
+     ],
+     [
+      "Grand Indonesia",
+      "VELVET",
+      "18:40"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "19:30"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "GOLD CLASS",
+      "19:35"
+     ]
+    ]
+   },
+   "imdb": null,
+   "yt_views": 22847762,
+   "yt_id": "AYkPRN874m8"
+  },
+  {
+   "judul": "RASCAL DOES NOT DREAM OF A DEAR FRIEND",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "16:25 18:50 21:15"
+     ],
+     [
+      "FX Sudirman",
+      "SATIN",
+      "16:30 21:30"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "14:20"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "13:35 18:20"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "14:30"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt39927807",
+    "rating": 9.3,
+    "votes": 1975,
+    "rank": 7854,
+    "cast": "Sora Amamiya, Kaito Ishikawa",
+    "director": "Sôichi Masui, Yang Xiaomu",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "Mz5IvZ5WAc4"
+  },
+  {
+   "judul": "RATU PETAKA",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "12:30"
+     ]
+    ]
+   },
+   "imdb": null,
+   "yt_views": null,
+   "yt_id": "y5zwO3PWaYQ"
+  },
+  {
+   "judul": "SEPORSI MIE AYAM SEBELUM MATI",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "14:15"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "20:30"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt45292829",
+    "rating": 7.5,
+    "votes": 79,
+    "rank": null,
+    "cast": null,
+    "director": "Kuntz Agus",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "n8O2BwOuVfA"
+  },
+  {
+   "judul": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Grand Indonesia",
+      "4DX",
+      "14:05 17:10"
+     ],
+     [
+      "Grand Indonesia",
+      "GOLD CLASS",
+      "14:45 20:45"
+     ],
+     [
+      "Grand Indonesia",
+      "VELVET",
+      "15:25"
+     ],
+     [
+      "Grand Indonesia",
+      "SATIN",
+      "17:40"
+     ],
+     [
+      "Central Park",
+      "VELVET",
+      "14:10 17:25 20:35"
+     ],
+     [
+      "Central Park",
+      "4DX",
+      "14:40 17:55"
+     ],
+     [
+      "Central Park",
+      "SATIN",
+      "14:50 18:05 21:20"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "15:45"
+     ],
+     [
+      "Central Park",
+      "SCREENX",
+      "17:00"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "18:50"
+     ],
+     [
+      "Aeon Mall JGC",
+      "GOLD CLASS",
+      "14:05 17:10"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SCREENX",
+      "19:40"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SCREENX",
+      "19:40"
+     ],
+     [
+      "Aeon Mall JGC",
+      "VELVET",
+      "20:40"
+     ],
+     [
+      "Pacific Place",
+      "VELVET",
+      "16:50"
+     ],
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "19:30"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "20:35"
+     ],
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "21:35"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "12:35"
+     ],
+     [
+      "Poins Mall",
+      "SATIN",
+      "19:05"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "14:45"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "19:10"
+     ],
+     [
+      "Green Pramuka Mall",
+      "REGULAR",
+      "16:00 19:30"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "GOLD CLASS",
+      "16:25"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt32558705",
+    "rating": 7.4,
+    "votes": 64073,
+    "rank": 5,
+    "cast": "Joseph Zada, Jesse Plemons",
+    "director": "Francis Lawrence",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "I0-lW3oo8LI"
+  },
+  {
+   "judul": "WICKER",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Pacific Place",
+      "REGULAR",
+      "15:55 18:15"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt29611136",
+    "rating": 7.2,
+    "votes": 17735,
+    "rank": 66,
+    "cast": "Olivia Colman, Alexander Skarsgård",
+    "director": "Alex Huston Fischer, Eleanor Wilson",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "HP0BWBWn14I"
+  },
+  {
+   "judul": "YOUR NAME.",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "FX Sudirman",
+      "SATIN",
+      "13:15 15:30 17:45 20:00"
+     ],
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "19:10 21:25"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "13:25 19:00 21:20"
+     ],
+     [
+      "Central Park",
+      "VELVET",
+      "14:20 20:55"
+     ],
+     [
+      "Grand Indonesia",
+      "STARIUM",
+      "18:00 20:20"
+     ],
+     [
+      "Grand Indonesia",
+      "SATIN",
+      "21:05"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "16:00 20:50"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "14:30"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt5311514",
+    "rating": 8.4,
+    "votes": 412294,
+    "rank": 1126,
+    "cast": "Ryūnosuke Kamiki, Mone Kamishiraishi",
+    "director": "Makoto Shinkai",
+    "year": 2016
+   },
+   "yt_views": null,
+   "yt_id": "uyKZP-XvQ2U"
+  },
+  {
+   "judul": "ZERO A.D.: THE BIRTH OF CHRIST",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Green Pramuka Mall",
+      "REGULAR",
+      "13:40"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "16:20"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "17:00 19:25"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "12:30 14:50 17:10"
+     ],
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "12:35"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "13:00"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "13:40 16:05 18:30"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "14:15 19:10"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "16:45"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "16:45 19:05 21:30"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt34491649",
+    "rating": 6.1,
+    "votes": 465,
+    "rank": 192,
+    "cast": "Deva Cassel, Sam Worthington",
+    "director": "Alejandro Monteverde",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "lRF1Etsd4wo"
+  }
+ ]
 }
