@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-19 09:07 WIB",
- "total_sec": 42,
+ "generated_at": "2026-12-20 08:54 WIB",
+ "total_sec": 32,
  "pass": false,
  "sources": {
   "XXI": {
    "source": "XXI",
    "index": {
     "status": 403,
-    "ms": 168,
-    "bytes": 5402,
+    "ms": 170,
+    "bytes": 5391,
     "server": "cloudflare",
-    "cf_ray": "a6c2da503efe9a79-DFW",
+    "cf_ray": "a6cb057a5ba8e6fa-SJC",
     "cf_mitigated": "challenge",
     "title": "Just a moment..."
    },
@@ -26,49 +26,49 @@
    "coverage": "default halaman (Jakarta, hari ini)",
    "index": {
     "status": 200,
-    "ms": 2925,
-    "bytes": 97271,
+    "ms": 2209,
+    "bytes": 96254,
     "server": "CW",
     "cf_ray": null,
     "cf_mitigated": null,
     "title": "Jadwal Tayang Film | CGV Cinemas"
    },
-   "movies_listed": 8,
+   "movies_listed": 6,
    "ok": true,
-   "pages_ok": 8,
+   "pages_ok": 6,
    "status_hist": {
-    "200": 8
+    "200": 6
    },
    "pages_without_cinemas_json": 0,
    "no_json_sample": [],
-   "rows": 96,
-   "films": 7,
+   "rows": 89,
+   "films": 5,
    "cinemas": 12,
    "cinema_names": [
     "Central Park",
+    "Grand Indonesia",
+    "Bella Terra Lifestyle Center",
+    "Aeon Mall JGC",
+    "Transmart Cempaka Putih",
+    "Buaran Plaza",
+    "Sunter Mall",
+    "Poins Mall",
     "Green Pramuka Mall",
     "FX Sudirman",
     "Pacific Place",
-    "Grand Indonesia",
-    "Aeon Mall JGC",
-    "Sunter Mall",
-    "Buaran Plaza",
-    "Slipi Jaya",
-    "Transmart Cempaka Putih",
-    "Poins Mall",
-    "Bella Terra Lifestyle Center"
+    "Slipi Jaya"
    ],
-   "sec": 6
+   "sec": 5
   },
   "Cinepolis": {
    "source": "Cinepolis",
-   "date": "19/12/2026",
+   "date": "20/12/2026",
    "index": {
     "status": 403,
-    "ms": 317,
-    "bytes": 4911,
+    "ms": 133,
+    "bytes": 4910,
     "server": "cloudflare",
-    "cf_ray": "a6c2da518cd551b3-DFW",
+    "cf_ray": "a6cb057a6f56ad01-SJC",
     "cf_mitigated": null,
     "title": "Attention Required! | Cloudflare"
    },
@@ -82,48 +82,43 @@
   "IMDb": {
    "suggestion": {
     "status_hist": {
-     "200": 6
+     "200": 4
     },
     "matched": 4,
-    "of": 6
+    "of": 4
    },
    "datasets": {
-    "basics": {
-     "status": 200,
-     "rows": 13080084,
-     "ms": 11859
-    },
     "ratings": {
      "status": 200,
-     "rows": 1744465,
-     "ms": 872
+     "rows": 1744805,
+     "ms": 1194
     },
     "crew": {
      "status": 200,
-     "rows": 13080084,
-     "ms": 6885
+     "rows": 13082958,
+     "ms": 8975
     },
     "names": {
      "status": 200,
-     "rows": 15906301,
-     "ms": 13799
+     "rows": 15909723,
+     "ms": 16076
     }
    },
-   "with_id": 5,
-   "with_rating": 5,
-   "with_director": 5,
+   "with_id": 4,
+   "with_rating": 4,
+   "with_director": 4,
    "ok": true,
-   "sec": 34
+   "sec": 27
   },
   "YouTube": {
-   "ok": true,
-   "films_with_trailer_id": 6,
-   "views_found": 1,
+   "ok": false,
+   "films_with_trailer_id": 4,
+   "views_found": 0,
    "status_hist": {
-    "200": 6
+    "200": 4
    },
    "sec": 1
   }
  },
- "films_total": 6
+ "films_total": 4
 }
