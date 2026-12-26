@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-23 10:19 WIB",
- "total_sec": 35,
+ "generated_at": "2026-12-26 09:58 WIB",
+ "total_sec": 49,
  "pass": false,
  "sources": {
   "XXI": {
    "source": "XXI",
    "index": {
     "status": 403,
-    "ms": 104,
-    "bytes": 5391,
+    "ms": 162,
+    "bytes": 5393,
     "server": "cloudflare",
-    "cf_ray": "a6e43963ebbb503f-PDX",
+    "cf_ray": "a6fcd24fea996cba-ORD",
     "cf_mitigated": "challenge",
     "title": "Just a moment..."
    },
@@ -26,49 +26,49 @@
    "coverage": "default halaman (Jakarta, hari ini)",
    "index": {
     "status": 200,
-    "ms": 1087,
-    "bytes": 98302,
+    "ms": 2788,
+    "bytes": 102019,
     "server": "CW",
     "cf_ray": null,
     "cf_mitigated": null,
     "title": "Jadwal Tayang Film | CGV Cinemas"
    },
-   "movies_listed": 7,
+   "movies_listed": 11,
    "ok": true,
-   "pages_ok": 7,
+   "pages_ok": 11,
    "status_hist": {
-    "200": 7
+    "200": 11
    },
    "pages_without_cinemas_json": 0,
    "no_json_sample": [],
-   "rows": 93,
-   "films": 6,
+   "rows": 133,
+   "films": 10,
    "cinemas": 12,
    "cinema_names": [
     "Aeon Mall JGC",
     "Bella Terra Lifestyle Center",
     "Central Park",
     "Grand Indonesia",
-    "Slipi Jaya",
-    "Buaran Plaza",
-    "Sunter Mall",
     "Transmart Cempaka Putih",
     "FX Sudirman",
-    "Poins Mall",
     "Pacific Place",
-    "Green Pramuka Mall"
+    "Sunter Mall",
+    "Slipi Jaya",
+    "Green Pramuka Mall",
+    "Poins Mall",
+    "Buaran Plaza"
    ],
-   "sec": 2
+   "sec": 6
   },
   "Cinepolis": {
    "source": "Cinepolis",
-   "date": "23/12/2026",
+   "date": "26/12/2026",
    "index": {
     "status": 403,
-    "ms": 78,
-    "bytes": 4910,
+    "ms": 112,
+    "bytes": 4913,
     "server": "cloudflare",
-    "cf_ray": "a6e43963fe07b298-PDX",
+    "cf_ray": "a6fcd24febaef602-ORD",
     "cf_mitigated": null,
     "title": "Attention Required! | Cloudflare"
    },
@@ -82,48 +82,48 @@
   "IMDb": {
    "suggestion": {
     "status_hist": {
-     "200": 5
+     "200": 9
     },
-    "matched": 4,
-    "of": 5
+    "matched": 6,
+    "of": 9
    },
    "datasets": {
     "basics": {
      "status": 200,
-     "rows": 13090657,
-     "ms": 8894
+     "rows": 13095712,
+     "ms": 14647
     },
     "ratings": {
      "status": 200,
-     "rows": 1746178,
-     "ms": 683
+     "rows": 1747137,
+     "ms": 1075
     },
     "crew": {
      "status": 200,
-     "rows": 13090657,
-     "ms": 5624
+     "rows": 13095712,
+     "ms": 8536
     },
     "names": {
      "status": 200,
-     "rows": 15918451,
-     "ms": 10366
+     "rows": 15924833,
+     "ms": 15702
     }
    },
-   "with_id": 5,
-   "with_rating": 5,
-   "with_director": 5,
+   "with_id": 8,
+   "with_rating": 3,
+   "with_director": 8,
    "ok": true,
-   "sec": 26
+   "sec": 41
   },
   "YouTube": {
-   "ok": false,
-   "films_with_trailer_id": 5,
-   "views_found": 0,
+   "ok": true,
+   "films_with_trailer_id": 9,
+   "views_found": 1,
    "status_hist": {
-    "429": 5
+    "200": 9
    },
-   "sec": 6
+   "sec": 2
   }
  },
- "films_total": 5
+ "films_total": 9
 }
