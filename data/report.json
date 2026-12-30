@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-27 09:33 WIB",
- "total_sec": 48,
+ "generated_at": "2026-12-30 10:30 WIB",
+ "total_sec": 37,
  "pass": false,
  "sources": {
   "XXI": {
    "source": "XXI",
    "index": {
     "status": 403,
-    "ms": 138,
-    "bytes": 5404,
+    "ms": 140,
+    "bytes": 5403,
     "server": "cloudflare",
-    "cf_ray": "a704eb541942e762-IAD",
+    "cf_ray": "a71df7d64ab4acf0-MSP",
     "cf_mitigated": "challenge",
     "title": "Just a moment..."
    },
@@ -26,49 +26,62 @@
    "coverage": "default halaman (Jakarta, hari ini)",
    "index": {
     "status": 200,
-    "ms": 2684,
-    "bytes": 102315,
+    "ms": 3081,
+    "bytes": 100491,
     "server": "CW",
     "cf_ray": null,
     "cf_mitigated": null,
     "title": "Jadwal Tayang Film | CGV Cinemas"
    },
-   "movies_listed": 14,
+   "movies_listed": 11,
    "ok": true,
-   "pages_ok": 14,
+   "pages_ok": 11,
    "status_hist": {
-    "200": 14
+    "200": 11
    },
-   "pages_without_cinemas_json": 0,
-   "no_json_sample": [],
-   "rows": 136,
-   "films": 13,
+   "pages_without_cinemas_json": 2,
+   "no_json_sample": [
+    {
+     "id": "26074900",
+     "status": 200,
+     "bytes": 105067,
+     "has_cinemas_key": true
+    },
+    {
+     "id": "26005400",
+     "status": 200,
+     "bytes": 100942,
+     "has_cinemas_key": true
+    }
+   ],
+   "rows": 139,
+   "films": 8,
    "cinemas": 12,
    "cinema_names": [
-    "FX Sudirman",
-    "Poins Mall",
-    "Aeon Mall JGC",
-    "Bella Terra Lifestyle Center",
-    "Grand Indonesia",
-    "Sunter Mall",
     "Pacific Place",
+    "Aeon Mall JGC",
+    "Grand Indonesia",
+    "Central Park",
+    "Bella Terra Lifestyle Center",
+    "FX Sudirman",
+    "Sunter Mall",
+    "Buaran Plaza",
+    "Poins Mall",
     "Green Pramuka Mall",
     "Slipi Jaya",
-    "Central Park",
-    "Transmart Cempaka Putih",
-    "Buaran Plaza"
+    "Transmart Cempaka Putih"
    ],
    "sec": 6
   },
   "Cinepolis": {
    "source": "Cinepolis",
-   "date": "27/12/2026",
+   "date": "30/12/2026",
    "index": {
     "status": 403,
-    "ms": 280,
-    "bytes": 4912,
+    "ms": 328,
+    "bytes": 4911,
     "server": "cloudflare",
-    "cf_ray": "a704eb5558f2a0e7-IAD",
+    "cf_ray": "a71df7d7ab51a1c7-MSP",
     "cf_mitigated": null,
     "title": "Attention Required! | Cloudflare"
    },
@@ -82,48 +95,48 @@
   "IMDb": {
    "suggestion": {
     "status_hist": {
-     "200": 12
+     "200": 8
     },
-    "matched": 6,
-    "of": 12
+    "matched": 5,
+    "of": 8
    },
    "datasets": {
     "basics": {
      "status": 200,
-     "rows": 13101502,
-     "ms": 14009
+     "rows": 13110782,
+     "ms": 10056
     },
     "ratings": {
      "status": 200,
-     "rows": 1747946,
-     "ms": 1057
+     "rows": 1749195,
+     "ms": 807
     },
     "crew": {
      "status": 200,
-     "rows": 13101502,
-     "ms": 8526
+     "rows": 13110782,
+     "ms": 6298
     },
     "names": {
      "status": 200,
-     "rows": 15928168,
-     "ms": 15699
+     "rows": 15937234,
+     "ms": 11433
     }
    },
    "with_id": 8,
-   "with_rating": 6,
+   "with_rating": 7,
    "with_director": 8,
    "ok": true,
-   "sec": 40
+   "sec": 29
   },
   "YouTube": {
-   "ok": true,
-   "films_with_trailer_id": 12,
-   "views_found": 2,
+   "ok": false,
+   "films_with_trailer_id": 8,
+   "views_found": 0,
    "status_hist": {
-    "200": 12
+    "200": 8
    },
-   "sec": 2
+   "sec": 1
   }
  },
- "films_total": 12
+ "films_total": 8
 }
