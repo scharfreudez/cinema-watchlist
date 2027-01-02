@@ -1,13 +1,255 @@
 {
- "generated_at": "2026-12-30 10:30 WIB",
+ "generated_at": "2027-01-02 10:27 WIB",
  "films": [
   {
-   "judul": "(INFINITY VISION) AVENGERS: DOOMSDAY",
+   "judul": "5CM REVOLUSI HATI",
    "jaringan": [
     "CGV"
    ],
    "showtimes": {
     "CGV": [
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "11:15"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt39306794",
+    "rating": 7.8,
+    "votes": 9,
+    "rank": null,
+    "cast": null,
+    "director": "Emil Heradi",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "Z4S04kpDXpo"
+  },
+  {
+   "judul": "ASTERIX: THE KINGDOM OF NUBIA",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "12:10"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "12:00 16:55"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "17:20 19:20"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "19:10"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt32243339",
+    "rating": 6.5,
+    "votes": 735,
+    "rank": 3287,
+    "cast": "Christian Clavier, François-Xavier Demaison",
+    "director": "Alexandre Heboyan",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "RjJK-Flzexg"
+  },
+  {
+   "judul": "AVENGERS: DOOMSDAY",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "13:00 16:00 19:00 22:00"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "GOLD CLASS",
+      "14:50"
+     ],
+     [
+      "FX Sudirman",
+      "SATIN",
+      "13:45 22:00"
+     ],
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "17:10"
+     ],
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "11:30"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "13:20 19:30"
+     ],
+     [
+      "Pacific Place",
+      "VELVET",
+      "15:50 22:05"
+     ],
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "18:30"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "10:35 16:45"
+     ],
+     [
+      "Grand Indonesia",
+      "SATIN",
+      "11:15 17:00"
+     ],
+     [
+      "Grand Indonesia",
+      "VELVET",
+      "13:35 19:20"
+     ],
+     [
+      "Grand Indonesia",
+      "GOLD CLASS",
+      "18:00"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "18:30"
+     ],
+     [
+      "Green Pramuka Mall",
+      "REGULAR",
+      "10:45"
+     ],
+     [
+      "Green Pramuka Mall",
+      "REGULAR",
+      "12:15 15:15 18:15 21:15"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "11:00 16:00 19:00"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "20:30"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SATIN",
+      "11:30 19:35"
+     ],
+     [
+      "Aeon Mall JGC",
+      "VELVET",
+      "12:00 20:15"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "12:15 15:15 18:15 21:15"
+     ],
+     [
+      "Aeon Mall JGC",
+      "GOLD CLASS",
+      "13:20 16:20 21:50"
+     ],
+     [
+      "Central Park",
+      "SATIN",
+      "11:30 17:15"
+     ],
+     [
+      "Central Park",
+      "VELVET",
+      "14:05"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "21:35"
+     ],
+     [
+      "Buaran Plaza",
+      "REGULAR",
+      "11:45 14:45 17:45"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "12:20 15:15 18:10 21:10"
+     ],
+     [
+      "Slipi Jaya",
+      "REGULAR",
+      "12:20 15:20 18:20 21:20"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "12:45"
+     ],
+     [
+      "Poins Mall",
+      "REGULAR",
+      "17:20"
+     ],
+     [
+      "Poins Mall",
+      "SATIN",
+      "20:20"
+     ],
+     [
+      "Grand Indonesia",
+      "(MINI) SCREENX",
+      "11:00 14:10 17:15 20:25"
+     ],
+     [
+      "Grand Indonesia",
+      "SCREENX",
+      "13:00 21:35"
+     ],
+     [
+      "Grand Indonesia",
+      "SCREENX",
+      "13:00 21:35"
+     ],
+     [
+      "Grand Indonesia",
+      "STARIUM",
+      "13:30"
+     ],
+     [
+      "Grand Indonesia",
+      "4DX",
+      "16:15 22:00"
+     ],
      [
       "Central Park",
       "REGULAR",
@@ -26,189 +268,19 @@
      [
       "Aeon Mall JGC",
       "SCREENX",
-      "13:00 21:00"
+      "13:30 21:30"
      ],
      [
       "Aeon Mall JGC",
       "SCREENX",
-      "13:00 21:00"
-     ],
-     [
-      "Grand Indonesia",
-      "SCREENX",
-      "13:00 21:00"
-     ],
-     [
-      "Grand Indonesia",
-      "SCREENX",
-      "13:00 21:00"
-     ],
-     [
-      "Grand Indonesia",
-      "4DX",
-      "13:15 21:15"
-     ],
-     [
-      "Grand Indonesia",
-      "(MINI) SCREENX",
-      "16:20 19:30"
-     ],
-     [
-      "Bella Terra Lifestyle Center",
-      "REGULAR",
-      "13:00 16:00 19:00 22:00"
-     ],
-     [
-      "Bella Terra Lifestyle Center",
-      "GOLD CLASS",
-      "14:15"
-     ],
-     [
-      "Pacific Place",
-      "GOLD CLASS",
-      "11:30"
-     ],
-     [
-      "Pacific Place",
-      "REGULAR",
-      "13:20 16:25 19:30"
-     ],
-     [
-      "Pacific Place",
-      "VELVET",
-      "15:50 22:05"
-     ],
-     [
-      "Pacific Place",
-      "GOLD CLASS",
-      "18:30"
-     ],
-     [
-      "FX Sudirman",
-      "SATIN",
-      "10:30 21:40"
-     ],
-     [
-      "FX Sudirman",
-      "SATIN",
-      "16:15"
-     ],
-     [
-      "FX Sudirman",
-      "REGULAR",
-      "18:00"
-     ],
-     [
-      "Grand Indonesia",
-      "REGULAR",
-      "10:35 16:45"
-     ],
-     [
-      "Grand Indonesia",
-      "GOLD CLASS",
-      "11:00"
-     ],
-     [
-      "Grand Indonesia",
-      "SATIN",
-      "12:10 17:55"
-     ],
-     [
-      "Grand Indonesia",
-      "VELVET",
-      "14:35"
-     ],
-     [
-      "Buaran Plaza",
-      "REGULAR",
-      "10:35"
-     ],
-     [
-      "Buaran Plaza",
-      "REGULAR",
-      "11:45 14:45 17:45 20:45"
-     ],
-     [
-      "Aeon Mall JGC",
-      "SATIN",
-      "10:45 16:15 21:40"
-     ],
-     [
-      "Aeon Mall JGC",
-      "REGULAR",
-      "11:45 14:45 17:45 20:45"
-     ],
-     [
-      "Aeon Mall JGC",
-      "GOLD CLASS",
-      "12:20 20:30"
-     ],
-     [
-      "Aeon Mall JGC",
-      "VELVET",
-      "15:45 18:45"
-     ],
-     [
-      "Central Park",
-      "SATIN",
-      "11:30 17:15"
-     ],
-     [
-      "Central Park",
-      "REGULAR",
-      "12:00 18:20"
-     ],
-     [
-      "Central Park",
-      "VELVET",
-      "14:50 21:10"
-     ],
-     [
-      "Central Park",
-      "REGULAR",
-      "20:15"
-     ],
-     [
-      "Poins Mall",
-      "REGULAR",
-      "12:00 15:00 18:05 21:10"
-     ],
-     [
-      "Poins Mall",
-      "SATIN",
-      "12:30 20:35"
-     ],
-     [
-      "Sunter Mall",
-      "REGULAR",
-      "12:00 15:00 18:00 21:00"
-     ],
-     [
-      "Green Pramuka Mall",
-      "REGULAR",
-      "12:15 15:15 18:15 21:15"
-     ],
-     [
-      "Transmart Cempaka Putih",
-      "REGULAR",
-      "12:15 15:15"
-     ],
-     [
-      "Transmart Cempaka Putih",
-      "SATIN SUITE",
-      "19:30"
-     ],
-     [
-      "Slipi Jaya",
-      "REGULAR",
-      "12:20 15:20 18:20 21:20"
+      "13:30 21:30"
      ]
     ]
    },
    "imdb": {
     "id": "tt21357150",
-    "rating": 6.6,
-    "votes": 261442,
+    "rating": 6.5,
+    "votes": 281494,
     "rank": 2,
     "cast": "Robert Downey Jr., Chris Evans",
     "director": "Anthony Russo, Joe Russo",
@@ -218,30 +290,30 @@
    "yt_id": "ldz6VnPfpig"
   },
   {
-   "judul": "5CM REVOLUSI HATI",
+   "judul": "BENERAN HOROR",
    "jaringan": [
     "CGV"
    ],
    "showtimes": {
     "CGV": [
      [
-      "Grand Indonesia",
+      "Transmart Cempaka Putih",
       "REGULAR",
-      "14:30"
+      "12:30 16:30"
      ]
     ]
    },
    "imdb": {
-    "id": "tt39306794",
+    "id": "tt50321084",
     "rating": null,
     "votes": null,
-    "rank": null,
-    "cast": null,
-    "director": "Emil Heradi",
+    "rank": 48454,
+    "cast": "Bucek Depp, Opie Kumis",
+    "director": "Anto Tanjung",
     "year": 2026
    },
    "yt_views": null,
-   "yt_id": "Z4S04kpDXpo"
+   "yt_id": "edD2PTEDT9c"
   },
   {
    "judul": "DATANG AKAN PERGI",
@@ -258,59 +330,49 @@
      [
       "Aeon Mall JGC",
       "REGULAR",
-      "11:00 13:05 15:10 21:55"
-     ],
-     [
-      "Transmart Cempaka Putih",
-      "REGULAR",
-      "12:05 14:15 16:20"
-     ],
-     [
-      "Transmart Cempaka Putih",
-      "REGULAR",
-      "18:15"
-     ],
-     [
-      "Poins Mall",
-      "REGULAR",
-      "12:20"
-     ],
-     [
-      "Slipi Jaya",
-      "REGULAR",
-      "12:40 14:45 19:10"
-     ],
-     [
-      "Green Pramuka Mall",
-      "REGULAR",
-      "12:45 14:50"
+      "11:15 13:20 15:25 17:30 19:40 21:45"
      ],
      [
       "Buaran Plaza",
       "REGULAR",
-      "13:35 19:30 21:40"
+      "11:20 17:25"
      ],
      [
-      "Central Park",
+      "Green Pramuka Mall",
       "REGULAR",
-      "15:30 17:45 20:00"
-     ],
-     [
-      "Grand Indonesia",
-      "REGULAR",
-      "17:05"
+      "13:40 18:10"
      ],
      [
       "Sunter Mall",
       "REGULAR",
-      "17:50"
+      "13:55"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "14:10 19:25"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "14:25"
+     ],
+     [
+      "Slipi Jaya",
+      "REGULAR",
+      "15:35 17:45"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "16:20 21:35"
      ]
     ]
    },
    "imdb": {
     "id": "tt39072351",
-    "rating": 8.2,
-    "votes": 24,
+    "rating": 7.5,
+    "votes": 37,
     "rank": null,
     "cast": null,
     "director": "Upi Avianto",
@@ -327,39 +389,9 @@
    "showtimes": {
     "CGV": [
      [
-      "Aeon Mall JGC",
-      "REGULAR",
-      "10:50 17:35"
-     ],
-     [
-      "Pacific Place",
-      "REGULAR",
-      "11:05 18:00"
-     ],
-     [
-      "Pacific Place",
-      "VELVET",
-      "12:30"
-     ],
-     [
-      "Pacific Place",
-      "GOLD CLASS",
-      "15:20"
-     ],
-     [
-      "Pacific Place",
-      "VELVET",
-      "19:00"
-     ],
-     [
-      "Pacific Place",
-      "GOLD CLASS",
-      "22:20"
-     ],
-     [
       "Grand Indonesia",
-      "REGULAR",
-      "11:25"
+      "VELVET",
+      "10:30"
      ],
      [
       "Grand Indonesia",
@@ -369,42 +401,72 @@
      [
       "Grand Indonesia",
       "GOLD CLASS",
-      "16:50"
-     ],
-     [
-      "Grand Indonesia",
-      "VELVET",
-      "20:30"
-     ],
-     [
-      "Central Park",
-      "VELVET",
-      "11:40 18:00"
-     ],
-     [
-      "Central Park",
-      "REGULAR",
-      "15:10 21:30"
-     ],
-     [
-      "Transmart Cempaka Putih",
-      "REGULAR",
-      "13:00 16:00 19:00"
-     ],
-     [
-      "Transmart Cempaka Putih",
-      "REGULAR",
-      "20:20"
+      "14:45"
      ],
      [
       "FX Sudirman",
       "SATIN",
-      "13:15"
+      "10:40"
      ],
      [
       "FX Sudirman",
       "SATIN",
-      "18:30"
+      "12:35 20:40"
+     ],
+     [
+      "Central Park",
+      "VELVET",
+      "10:55 17:15 20:25"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "16:25"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "21:20"
+     ],
+     [
+      "Pacific Place",
+      "VELVET",
+      "12:30"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "13:55"
+     ],
+     [
+      "Pacific Place",
+      "GOLD CLASS",
+      "15:20 21:30"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "16:25"
+     ],
+     [
+      "Pacific Place",
+      "VELVET",
+      "19:00"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "13:00 16:00 19:15"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "SATIN SUITE",
+      "14:30"
+     ],
+     [
+      "Transmart Cempaka Putih",
+      "REGULAR",
+      "21:00"
      ],
      [
       "Bella Terra Lifestyle Center",
@@ -415,13 +477,18 @@
       "Bella Terra Lifestyle Center",
       "REGULAR",
       "21:45"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "16:15"
      ]
     ]
    },
    "imdb": {
     "id": "tt31378509",
-    "rating": 7.8,
-    "votes": 125900,
+    "rating": 7.7,
+    "votes": 145554,
     "rank": 5,
     "cast": "Timothée Chalamet, Zendaya",
     "director": "Denis Villeneuve",
@@ -438,51 +505,46 @@
    "showtimes": {
     "CGV": [
      [
+      "Slipi Jaya",
+      "REGULAR",
+      "12:00"
+     ],
+     [
       "Bella Terra Lifestyle Center",
       "REGULAR",
       "12:40 15:05"
      ],
      [
-      "Sunter Mall",
+      "Buaran Plaza",
       "REGULAR",
-      "12:50"
-     ],
-     [
-      "Grand Indonesia",
-      "REGULAR",
-      "12:55 18:15"
+      "15:30"
      ],
      [
       "Central Park",
       "REGULAR",
-      "15:45"
-     ],
-     [
-      "Slipi Jaya",
-      "REGULAR",
-      "16:50 21:15"
-     ],
-     [
-      "Aeon Mall JGC",
-      "REGULAR",
-      "17:15 19:35"
+      "15:35"
      ],
      [
       "Green Pramuka Mall",
       "REGULAR",
-      "17:30"
+      "15:45"
      ],
      [
-      "Buaran Plaza",
+      "Grand Indonesia",
       "REGULAR",
-      "17:35"
+      "18:15"
+     ],
+     [
+      "Sunter Mall",
+      "REGULAR",
+      "22:00"
      ]
     ]
    },
    "imdb": {
     "id": "tt40194341",
-    "rating": 7.6,
-    "votes": 49,
+    "rating": 7.5,
+    "votes": 51,
     "rank": null,
     "cast": null,
     "director": "Affandi Abdul Rachman",
@@ -498,6 +560,36 @@
    ],
    "showtimes": {
     "CGV": [
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "10:40 13:15 15:45 18:15 20:45"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "REGULAR",
+      "11:30 14:00 16:30 19:00 21:30"
+     ],
+     [
+      "Bella Terra Lifestyle Center",
+      "GOLD CLASS",
+      "12:20 17:55"
+     ],
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "11:00 13:35 16:10 18:45 21:20"
+     ],
+     [
+      "FX Sudirman",
+      "SATIN",
+      "15:35 18:10"
+     ],
+     [
+      "FX Sudirman",
+      "SATIN",
+      "16:50 19:25"
+     ],
      [
       "Pacific Place",
       "VELVET",
@@ -516,12 +608,12 @@
      [
       "Pacific Place",
       "GOLD CLASS",
-      "12:45 21:35"
+      "12:45"
      ],
      [
       "Pacific Place",
       "GOLD CLASS",
-      "14:35 17:10 19:45"
+      "14:35 17:10 19:45 22:20"
      ],
      [
       "Pacific Place",
@@ -529,79 +621,74 @@
       "15:35 18:10 20:45"
      ],
      [
-      "Aeon Mall JGC",
+      "Grand Indonesia",
       "SCREENX",
-      "10:30 16:00 18:30"
-     ],
-     [
-      "Aeon Mall JGC",
-      "SCREENX",
-      "10:30 16:00 18:30"
-     ],
-     [
-      "Aeon Mall JGC",
-      "VELVET",
-      "10:45 13:15 21:45"
-     ],
-     [
-      "Aeon Mall JGC",
-      "REGULAR",
-      "11:30 14:00 16:30 19:00 21:30"
-     ],
-     [
-      "Aeon Mall JGC",
-      "REGULAR",
-      "12:30 15:00 17:30 20:00"
-     ],
-     [
-      "Aeon Mall JGC",
-      "SATIN",
-      "13:45 19:15"
-     ],
-     [
-      "Aeon Mall JGC",
-      "GOLD CLASS",
-      "15:25 18:00"
+      "10:30 16:10 18:45"
      ],
      [
       "Grand Indonesia",
       "SCREENX",
-      "10:30 16:00 18:30"
-     ],
-     [
-      "Grand Indonesia",
-      "SCREENX",
-      "10:30 16:00 18:30"
-     ],
-     [
-      "Grand Indonesia",
-      "4DX",
-      "10:45 16:15 18:45"
+      "10:30 16:10 18:45"
      ],
      [
       "Grand Indonesia",
       "STARIUM",
-      "11:30 14:00 16:30 19:00 21:30"
+      "10:45 16:30 19:00 21:30"
      ],
      [
       "Grand Indonesia",
-      "VELVET",
-      "11:45 17:45"
+      "4DX",
+      "11:00 13:35 19:25"
      ],
      [
       "Grand Indonesia",
       "GOLD CLASS",
-      "14:15 20:00"
+      "12:00 21:05"
      ],
      [
       "Grand Indonesia",
       "SATIN",
-      "15:15 21:00"
+      "14:20 20:10"
      ],
      [
       "Grand Indonesia",
+      "VELVET",
+      "16:45 22:25"
+     ],
+     [
+      "Aeon Mall JGC",
       "REGULAR",
-      "19:30 22:00"
+      "10:30 13:00 15:30 18:00 20:30"
+     ],
+     [
+      "Aeon Mall JGC",
+      "GOLD CLASS",
+      "10:45 19:20"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SCREENX",
+      "11:00 16:30 19:00"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SCREENX",
+      "11:00 16:30 19:00"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "11:30 14:00 16:30 19:00 21:30"
+     ],
+     [
+      "Aeon Mall JGC",
+      "SATIN",
+      "14:30 17:05"
+     ],
+     [
+      "Aeon Mall JGC",
+      "VELVET",
+      "15:05 17:40"
      ],
      [
       "Central Park",
@@ -621,12 +708,17 @@
      [
       "Central Park",
       "REGULAR",
-      "12:15 14:55 17:35"
+      "12:00 14:40 17:20 20:00"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "12:15"
      ],
      [
       "Central Park",
       "VELVET",
-      "12:40 15:30 18:15 21:05"
+      "12:30 15:10 17:50 20:30"
      ],
      [
       "Central Park",
@@ -634,34 +726,19 @@
       "14:35 20:25"
      ],
      [
-      "Bella Terra Lifestyle Center",
+      "Buaran Plaza",
       "REGULAR",
-      "10:45 13:15 15:45 18:15 20:45"
+      "10:30 13:00 17:50 20:20"
      ],
      [
-      "Bella Terra Lifestyle Center",
+      "Buaran Plaza",
       "REGULAR",
-      "11:30 14:00 16:30 19:00 21:30"
+      "11:30 14:00 16:30 19:00"
      ],
      [
-      "Bella Terra Lifestyle Center",
-      "GOLD CLASS",
-      "11:45 17:15"
-     ],
-     [
-      "FX Sudirman",
-      "SATIN",
-      "10:45 19:20 21:50"
-     ],
-     [
-      "FX Sudirman",
+      "Sunter Mall",
       "REGULAR",
-      "11:30 14:00 16:30 19:00 21:30"
-     ],
-     [
-      "FX Sudirman",
-      "SATIN",
-      "13:30 16:00"
+      "10:30 13:00 15:30 18:00"
      ],
      [
       "Sunter Mall",
@@ -669,76 +746,56 @@
       "11:30 14:00 16:30 19:00 21:30"
      ],
      [
-      "Sunter Mall",
+      "Green Pramuka Mall",
       "REGULAR",
-      "15:15 20:05"
+      "10:30 13:00 15:30 18:00 20:30"
      ],
      [
-      "Buaran Plaza",
+      "Green Pramuka Mall",
       "REGULAR",
       "11:30 14:00 16:30 19:00 21:30"
      ],
      [
-      "Buaran Plaza",
-      "REGULAR",
-      "12:30 15:00 20:00"
-     ],
-     [
-      "Poins Mall",
+      "Slipi Jaya",
       "REGULAR",
       "11:30 14:00 16:30 19:00 21:30"
      ],
      [
       "Poins Mall",
       "SATIN",
-      "15:30 18:05"
+      "11:30 14:00"
      ],
      [
-      "Green Pramuka Mall",
+      "Poins Mall",
       "REGULAR",
-      "11:30 14:00 16:30 19:00 21:30"
+      "12:15 14:45 20:20"
      ],
      [
-      "Green Pramuka Mall",
+      "Poins Mall",
       "REGULAR",
-      "12:30 15:00"
-     ],
-     [
-      "Green Pramuka Mall",
-      "REGULAR",
-      "20:15"
-     ],
-     [
-      "Slipi Jaya",
-      "REGULAR",
-      "11:30 14:00 16:30 19:00 21:30"
-     ],
-     [
-      "Slipi Jaya",
-      "REGULAR",
-      "15:30 18:00"
+      "15:50 18:25"
      ],
      [
       "Transmart Cempaka Putih",
       "SATIN SUITE",
-      "12:00 14:30 17:00"
+      "12:00 17:45 20:15"
      ],
      [
       "Transmart Cempaka Putih",
       "REGULAR",
-      "12:30 15:00 17:30 20:00"
+      "12:15 14:45 17:15 19:45"
      ],
      [
       "Transmart Cempaka Putih",
       "REGULAR",
-      "18:30 21:00"
+      "18:30"
      ]
     ]
    },
    "imdb": {
     "id": "tt26735127",
     "rating": 6.2,
-    "votes": 5981,
+    "votes": 10329,
     "rank": 8,
     "cast": "Dwayne Johnson, Kevin Hart",
     "director": "Jake Kasdan",
@@ -762,69 +819,69 @@
      [
       "Bella Terra Lifestyle Center",
       "GOLD CLASS",
-      "19:45"
+      "20:25"
      ],
      [
-      "FX Sudirman",
+      "Grand Indonesia",
       "REGULAR",
-      "11:00 21:00"
-     ],
-     [
-      "Slipi Jaya",
-      "REGULAR",
-      "11:45 20:30"
+      "11:25 15:20 21:10"
      ],
      [
       "Central Park",
       "REGULAR",
-      "11:50 18:15"
+      "11:45 18:00 21:50"
      ],
      [
-      "Sunter Mall",
+      "Slipi Jaya",
       "REGULAR",
-      "12:10 16:00 19:50"
+      "11:45"
      ],
      [
-      "Grand Indonesia",
-      "(MINI) SCREENX",
-      "12:25"
-     ],
-     [
-      "Grand Indonesia",
+      "Slipi Jaya",
       "REGULAR",
-      "16:35 20:30"
-     ],
-     [
-      "Aeon Mall JGC",
-      "REGULAR",
-      "13:50 20:30"
-     ],
-     [
-      "Pacific Place",
-      "REGULAR",
-      "14:10 21:05"
+      "14:20 18:10"
      ],
      [
       "Poins Mall",
       "REGULAR",
-      "14:30 20:30"
+      "11:50 20:10"
+     ],
+     [
+      "Poins Mall",
+      "SATIN",
+      "16:30"
+     ],
+     [
+      "FX Sudirman",
+      "REGULAR",
+      "13:20 20:15"
      ],
      [
       "Buaran Plaza",
       "REGULAR",
-      "15:45"
+      "13:35 19:40"
+     ],
+     [
+      "Pacific Place",
+      "REGULAR",
+      "18:50"
+     ],
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "19:15"
      ],
      [
       "Green Pramuka Mall",
       "REGULAR",
-      "19:50"
+      "20:15"
      ]
     ]
    },
    "imdb": {
     "id": "tt28228084",
-    "rating": 7.4,
-    "votes": 51850,
+    "rating": 5.2,
+    "votes": 54179,
     "rank": 21,
     "cast": "Shah Rukh Khan, Suhana Khan",
     "director": "Siddharth Anand",
@@ -832,6 +889,42 @@
    },
    "yt_views": null,
    "yt_id": "ICA0FzFn1eE"
+  },
+  {
+   "judul": "MAYDAYLAND: ENCORE OF YESTERDAY",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Aeon Mall JGC",
+      "REGULAR",
+      "14:00"
+     ],
+     [
+      "Grand Indonesia",
+      "REGULAR",
+      "14:00"
+     ],
+     [
+      "Central Park",
+      "REGULAR",
+      "15:00"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt54192751",
+    "rating": null,
+    "votes": null,
+    "rank": null,
+    "cast": "Mayday",
+    "director": "Wei Yi-Min",
+    "year": 2026
+   },
+   "yt_views": null,
+   "yt_id": "hGoj-fPbYZw"
   },
   {
    "judul": "ONCE UPON A TIME IN THE MIDDLE EAST",
@@ -843,19 +936,19 @@
      [
       "Central Park",
       "REGULAR",
-      "12:30"
+      "11:15"
      ],
      [
       "Grand Indonesia",
       "REGULAR",
-      "15:25 20:45"
+      "12:30 15:25 20:45"
      ]
     ]
    },
    "imdb": {
     "id": "tt34386754",
     "rating": 8.2,
-    "votes": 3646,
+    "votes": 3781,
     "rank": 1637,
     "cast": "Teng Shen, Qiming Jiang",
     "director": "Muye Wen",
@@ -863,6 +956,32 @@
    },
    "yt_views": null,
    "yt_id": "MzEHRmiZXV0"
+  },
+  {
+   "judul": "YOUR NAME.",
+   "jaringan": [
+    "CGV"
+   ],
+   "showtimes": {
+    "CGV": [
+     [
+      "Poins Mall",
+      "REGULAR",
+      "15:35 17:50"
+     ]
+    ]
+   },
+   "imdb": {
+    "id": "tt5311514",
+    "rating": 8.4,
+    "votes": 414231,
+    "rank": 1155,
+    "cast": "Ryūnosuke Kamiki, Mone Kamishiraishi",
+    "director": "Makoto Shinkai",
+    "year": 2016
+   },
+   "yt_views": null,
+   "yt_id": "uyKZP-XvQ2U"
   }
  ]
 }

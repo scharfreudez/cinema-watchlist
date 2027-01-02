@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30 10:30 WIB",
- "total_sec": 37,
+ "generated_at": "2027-01-02 10:27 WIB",
+ "total_sec": 49,
  "pass": false,
  "sources": {
   "XXI": {
    "source": "XXI",
    "index": {
     "status": 403,
-    "ms": 140,
-    "bytes": 5403,
+    "ms": 198,
+    "bytes": 5395,
     "server": "cloudflare",
-    "cf_ray": "a71df7d64ab4acf0-MSP",
+    "cf_ray": "a736ab859c8cc0f4-DFW",
     "cf_mitigated": "challenge",
     "title": "Just a moment..."
    },
@@ -26,62 +26,49 @@
    "coverage": "default halaman (Jakarta, hari ini)",
    "index": {
     "status": 200,
-    "ms": 3081,
-    "bytes": 100491,
+    "ms": 3631,
+    "bytes": 101402,
     "server": "CW",
     "cf_ray": null,
     "cf_mitigated": null,
     "title": "Jadwal Tayang Film | CGV Cinemas"
    },
-   "movies_listed": 11,
+   "movies_listed": 13,
    "ok": true,
-   "pages_ok": 11,
+   "pages_ok": 13,
    "status_hist": {
-    "200": 11
+    "200": 13
    },
-   "pages_without_cinemas_json": 2,
-   "no_json_sample": [
-    {
-     "id": "26074900",
-     "status": 200,
-     "bytes": 105067,
-     "has_cinemas_key": true
-    },
-    {
-     "id": "26005400",
-     "status": 200,
-     "bytes": 100942,
-     "has_cinemas_key": true
-    }
-   ],
-   "rows": 139,
-   "films": 8,
+   "pages_without_cinemas_json": 0,
+   "no_json_sample": [],
+   "rows": 146,
+   "films": 12,
    "cinemas": 12,
    "cinema_names": [
-    "Pacific Place",
-    "Aeon Mall JGC",
-    "Grand Indonesia",
-    "Central Park",
     "Bella Terra Lifestyle Center",
     "FX Sudirman",
-    "Sunter Mall",
+    "Pacific Place",
+    "Grand Indonesia",
+    "Aeon Mall JGC",
+    "Central Park",
     "Buaran Plaza",
-    "Poins Mall",
+    "Sunter Mall",
     "Green Pramuka Mall",
     "Slipi Jaya",
+    "Poins Mall",
     "Transmart Cempaka Putih"
    ],
-   "sec": 6
+   "sec": 7
   },
   "Cinepolis": {
    "source": "Cinepolis",
-   "date": "30/12/2026",
+   "date": "02/01/2027",
    "index": {
     "status": 403,
-    "ms": 328,
-    "bytes": 4911,
+    "ms": 1102,
+    "bytes": 4912,
     "server": "cloudflare",
-    "cf_ray": "a71df7d7ab51a1c7-MSP",
+    "cf_ray": "a736ab8b9a98e5ee-DFW",
     "cf_mitigated": null,
     "title": "Attention Required! | Cloudflare"
    },
@@ -90,53 +77,53 @@
    "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![e",
    "hint": "kemungkinan halaman blokir/captcha",
    "rows": 0,
-   "sec": 0
+   "sec": 1
   },
   "IMDb": {
    "suggestion": {
     "status_hist": {
-     "200": 8
+     "200": 12
     },
-    "matched": 5,
-    "of": 8
+    "matched": 9,
+    "of": 12
    },
    "datasets": {
     "basics": {
      "status": 200,
-     "rows": 13110782,
-     "ms": 10056
+     "rows": 13119927,
+     "ms": 13974
     },
     "ratings": {
      "status": 200,
-     "rows": 1749195,
-     "ms": 807
+     "rows": 1750013,
+     "ms": 992
     },
     "crew": {
      "status": 200,
-     "rows": 13110782,
-     "ms": 6298
+     "rows": 13119927,
+     "ms": 7641
     },
     "names": {
      "status": 200,
-     "rows": 15937234,
-     "ms": 11433
+     "rows": 15945695,
+     "ms": 16195
     }
    },
-   "with_id": 8,
-   "with_rating": 7,
-   "with_director": 8,
+   "with_id": 12,
+   "with_rating": 10,
+   "with_director": 12,
    "ok": true,
-   "sec": 29
+   "sec": 40
   },
   "YouTube": {
    "ok": false,
-   "films_with_trailer_id": 8,
+   "films_with_trailer_id": 12,
    "views_found": 0,
    "status_hist": {
-    "200": 8
+    "200": 12
    },
-   "sec": 1
+   "sec": 2
   }
  },
- "films_total": 8
+ "films_total": 12
 }
